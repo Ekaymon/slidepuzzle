@@ -1,11 +1,14 @@
+from random import randint
+
 row0 = []
 row1 = []
 row2 = []
 
 values = ["00", "01", "02", "03", "04", "05", "06", "07", "08"]
+values_len = len(values)
 
-for len(values):
-    pass
+for i in range(values_len):
+	pass
 
 rows = [row0, row1, row2]
 
