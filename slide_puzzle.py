@@ -3,14 +3,26 @@ from random import randint
 row0 = []
 row1 = []
 row2 = []
+rows = [row0, row1, row2]
+
+pos_x = 0
+pos_y = 0
 
 values = ["00", "01", "02", "03", "04", "05", "06", "07", "08"]
 values_len = len(values)
 
-for i in range(values_len):
-	pass
+row_count = 3
 
-rows = [row0, row1, row2]
+for i in range(row_count):
+    for j in range(int(values_len / row_count)):
+        value = values[randint(0, len(values) - 1)]
+        values.remove(value)
+        (rows[i]).append(value)
+        if value == "00":
+            pos_x = j
+            pos_y = i
+
+
 
 #row0 = ["01", "00", "02"]
 #row1 = ["03", "04", "05"]
@@ -21,9 +33,6 @@ answer_row0 = ["00", "01", "02"]
 answer_row1 = ["03", "04", "05"]
 answer_row2 = ["06", "07", "08"]
 answer_rows = [answer_row0, answer_row1, answer_row2]
-
-pos_x = 0
-pos_y = 1
 
 moves = 0
 
